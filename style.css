@@ -1,0 +1,44 @@
+.box {
+  width: 30vw;
+  height: 70vh;
+  border: 1px red;
+  margin: auto;
+  position: relative;
+  top: 100px;
+  display: grid;
+  gap: 5px;
+  padding: 20px;
+}
+.calci {
+  display: flex;
+  justify-content: space-between;
+  gap: 5px;
+}
+.calci > button {
+  width: 25%;
+  font-size: 30px;
+  border: none;
+  border-radius: 5px;
+}
+.calci > button:hover {
+  background-color: rgb(99, 96, 96);
+}
+.input {
+  width: 100%;
+  font-size: 40px;
+  border: 1px solid gray;
+  text-align: end;
+  outline: none;
+  border-radius: 5px;
+  padding-right: 10px;
+}
+.ev {
+  color: aliceblue;
+  background-color: rgb(70, 70, 207);
+  font-size: 30px;
+}
+
+.ev:hover {
+  background-color: rgb(54, 54, 186);
+  font-size: 30px;
+}

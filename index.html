@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mini-Calculator1</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <form action="" class="box">
+      <input type="text" class="input" />
+      <div class="calci">
+        <button type="button" onclick="addVal('%')">%</button>
+        <button type="button" onclick="addVal('*')">*</button>
+        <button type="button" onclick="clearVal()">C</button>
+        <button type="button" onclick="deletechar()">DEL</button>
+      </div>
+      <div class="calci">
+        <button type="button" onclick="addVal(7)">7</button>
+        <button type="button" onclick="addVal(8)">8</button>
+        <button type="button" onclick="addVal(9)">9</button>
+        <button type="button" onclick="addVal('/')">/</button>
+      </div>
+      <div class="calci">
+        <button type="button" onclick="addVal(4)">4</button>
+        <button type="button" onclick="addVal(5)">5</button>
+        <button type="button" onclick="addVal(6)">6</button>
+        <button type="button" onclick="addVal('-')">-</button>
+      </div>
+      <div class="calci">
+        <button type="button" onclick="addVal(1)">1</button>
+        <button type="button" onclick="addVal(2)">2</button>
+        <button type="button" onclick="addVal(3)">3</button>
+        <button type="button" onclick="addVal('+')">+</button>
+      </div>
+      <div class="calci">
+        <button type="button" onclick="addVal('00')">00</button>
+        <button type="button" onclick="addVal(0)">0</button>
+        <button type="button" onclick="addVal('.')">.</button>
+        <button type="button" onclick="equalVal()" class="ev">=</button>
+      </div>
+    </form>
+    <script src="script.js"></script>
+  </body>
+</html>
